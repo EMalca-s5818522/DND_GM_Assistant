@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environment and credentials
+.env.*
+!.env.example
+
+# Local campaign data
+data/campaigns/*
+!data/campaigns/.gitkeep
+
+# Uploaded adventure modules
+data/modules/*
+!data/modules/.gitkeep
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local application state
+.streamlit/config.toml
