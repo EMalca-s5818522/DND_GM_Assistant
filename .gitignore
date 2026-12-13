@@ -241,3 +241,10 @@ data/modules/*
 
 # Local application state
 .streamlit/config.toml
+
+# Local assets
+data/assets/
+
+# VS Code workspace settings
+.vscode/
+**/.vscode/
